@@ -1,26 +1,33 @@
- # Projeto React Exercitai
- <h3>Aplicação com objetivo de incentivar o usuário a se exercitar ganhando level a cada etapa completada</h3>
- 
- ![ Alt text](exercitai4.gif)
- 
+# Exercitaí
 
-Link do app: https://exercitai.vercel.app/
+**English** · [Português](./README.pt-BR.md)
 
-<h4>1. WINDOWS</h4>
-<p>Para que o app funcione perfeitamente em localhost você precisa ter configurado o ambiente de desenvolvimento.</p>
+## About
 
-<ol>
-<li>Chocolatey;</li>
-<li>Node.js 14 (LTS);</li>
-<li>Yarn 1;</li>
-<li>JDK 11 (LTS);</li>
-</ol>
+A break timer offers a physical challenge when the countdown ends. Completing challenges earns experience and advances the user's level. Cookies retain progress between sessions.
 
-Fonte: https://react-native.rocketseat.dev/android/windows
+## Screenshots across devices
 
-<h4>2. CLONE<h4>
-<p>Após configurado o ambiente faça o clone e salve a pasta em um local de fácil acesso. Em seguida, abra a pasta dentro do Vscode de onde você salvou.</p>
+![Exercitaí · Desktop](./docs/screenshots/desktop.jpg)
 
-<h4>3. VSCODE</h4>
-<p>Para abrir o terminal no Visual Studio Segure cntrl + ' e digite: 'yarn dev' para iniciar o projeto.
-Em seu navegador digite localhost:3000 para visualizar a aplicação. Enjoy!</p>
+| Tablet | Mobile |
+| --- | --- |
+| ![Exercitaí · Tablet](./docs/screenshots/tablet.jpg) | ![Exercitaí · Mobile](./docs/screenshots/mobile.jpg) |
+
+## Technologies and structure
+
+| Location | Responsibility |
+| --- | --- |
+| [`src/contexts`](./src/contexts) | React contexts coordinate the countdown, challenge selection, experience, and level updates. |
+| [`src/pages/index.tsx`](./src/pages/index.tsx) | Next.js reads progress cookies on the server and passes the values to the page. Challenge content lives in challenges.json. |
+
+[Original project notes and acknowledgments](https://github.com/paulfms/projeto-react-next-exercitai/blob/6c5b50628dcb0fe991acc7eaeb72d972e791327e/README.md)
+
+## How to test locally
+
+This project uses Next.js 10. Use Node.js 16 and Yarn Classic 1.22 to reproduce the development environment. Open <http://localhost:3000> and start a one-minute cycle.
+
+```sh
+yarn install --frozen-lockfile
+yarn dev
+```
