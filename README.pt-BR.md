@@ -21,7 +21,7 @@ Um cronômetro propõe um desafio físico ao fim de cada contagem. Concluir desa
 | [`src/contexts`](./src/contexts) | Contextos React coordenam contagem, escolha do desafio, experiência e atualização de nível. |
 | [`src/pages/index.tsx`](./src/pages/index.tsx) | O Next.js lê os cookies de progresso no servidor e envia os valores à página. Os desafios estão em challenges.json. |
 
-[Notas e agradecimentos originais do projeto](https://github.com/paulfms/projeto-react-next-exercitai/blob/6c5b50628dcb0fe991acc7eaeb72d972e791327e/README.md)
+[Notas e agradecimentos originais do projeto](https://github.com/paulfms/react-next-exercitai/blob/6c5b50628dcb0fe991acc7eaeb72d972e791327e/README.md)
 
 ## Como testar localmente
 

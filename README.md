@@ -21,7 +21,7 @@ A break timer offers a physical challenge when the countdown ends. Completing ch
 | [`src/contexts`](./src/contexts) | React contexts coordinate the countdown, challenge selection, experience, and level updates. |
 | [`src/pages/index.tsx`](./src/pages/index.tsx) | Next.js reads progress cookies on the server and passes the values to the page. Challenge content lives in challenges.json. |
 
-[Original project notes and acknowledgments](https://github.com/paulfms/projeto-react-next-exercitai/blob/6c5b50628dcb0fe991acc7eaeb72d972e791327e/README.md)
+[Original project notes and acknowledgments](https://github.com/paulfms/react-next-exercitai/blob/6c5b50628dcb0fe991acc7eaeb72d972e791327e/README.md)
 
 ## How to test locally
 
